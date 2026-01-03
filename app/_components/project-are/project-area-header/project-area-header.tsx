@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import React from "react";
-import SortingDropDown from "../dropdown/sorting-drop-down";
 import { ArrowUpDown } from "lucide-react";
+import SortingDropDown from "../../dropdown/sorting-drop-down";
 
 const ProjectsAreaHeader = () => {
   return (

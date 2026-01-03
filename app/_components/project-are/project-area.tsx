@@ -1,7 +1,7 @@
 import { Card } from "@/components/ui/card";
 import React from "react";
-import ProjectsAreaHeader from "./project-area-header";
-import ProjectsAreaBoards from "./project-area-board";
+import ProjectsAreaBoards from "./project-area-task-board/project-area-board";
+import ProjectsAreaHeader from "./project-area-header/project-area-header";
 
 const ProjectsArea = () => {
   return (
