@@ -3,7 +3,6 @@ import { Poppins, DM_Sans } from "next/font/google";
 
 import "./globals.css";
 import { ThemeProvider } from "@/components/components/theme-provider";
-import Navbar from "@/components/nav-var";
 
 const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -32,7 +31,7 @@ export default function RootLayout({
           enableSystem
           // disableTransitionOnChange
         >
-          <Navbar />
+          {/* <Navbar /> */}
           {children}
         </ThemeProvider>
       </body>
